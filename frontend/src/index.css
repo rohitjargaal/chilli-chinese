@@ -1,0 +1,45 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    height: 5rem;
+    width: 100%;
+    padding: 0px 110px;
+    background-color: #e4e4e4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav img{
+    height: 5rem;
+    width: 5rem;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.homepage{
+    padding: 2rem;
+}
+.homepage .header{
+    height: 70vh;
+    width: 100%;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    background-image: url("../public/images/header.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}

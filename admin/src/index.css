@@ -1,0 +1,281 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.textarea {
+  padding: 10px;
+}
+
+.textarea:focus {
+  outline: none;
+}
+
+.content-con {
+  min-height: 100%;
+}
+
+
+/* login register page styling */
+
+
+.register-page,
+.login-page {
+  width: 100vw;
+  height: 100vh;
+  padding: 1rem 110px;
+  display: flex;
+  align-items: center;
+}
+
+.register-page video,
+.login-page video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  object-fit: cover;
+  opacity: 0.9;
+}
+
+form {
+  width: 30vmax;
+  margin: 0px auto;
+  padding: 1rem;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+form h1 {
+  color: #fca311;
+  text-align: center;
+}
+
+form .input-con {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 6px;
+  margin-top: 1rem;
+}
+
+.input-con label {
+  font-size: 1rem;
+}
+
+form .input-con input {
+  font-size: 1rem;
+  padding: 10px 1rem;
+  border: none;
+  border-bottom: 1px solid #000;
+  background-color: transparent;
+}
+
+form .input-con input:focus {
+  outline: none;
+}
+
+button {
+  padding: 12px 10px;
+  border: none;
+  background-color: #14213d;
+  color: #fff;
+  border-radius: 5px;
+  margin-top: 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* login register page styling  ended */
+
+
+
+
+.dashboard-page {
+  min-height: 100vh;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  grid-template-rows: 1;
+  gap: 1rem;
+  padding: 2rem;
+  background-color: #e5e5e5;
+}
+
+
+.left-comp {
+  padding: 3rem 1rem;
+  height: 100%;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  background-color: #fff;
+  border-radius: 1rem;
+}
+
+.left-comp h1 {
+  gap: 1rem;
+  display: flex;
+  justify-self: center;
+}
+
+.left-comp a {
+  text-decoration: none;
+  color: #000;
+}
+
+.left-comp .element {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 5px;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.left-comp .element h4 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.left-comp .element:hover {
+  background-color: #14213d;
+  color: #fff;
+}
+
+.right-comp {
+  height: 100%;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 1rem;
+  overflow-y: auto;
+}
+
+
+/* create page or edit page styling started */
+
+.create-page,
+.editprod-page {
+  height: 100%;
+}
+
+.create-page .input-con input[type=file]::file-selector-button {
+  border: none;
+  color: #e5e5e5;
+  background-color: #fca311;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* create page styling ended */
+
+
+
+/* all product page styling started */
+.all-product-page {
+  width: 100%;
+  min-height: 100%;
+}
+
+.all-product-page .card-con {
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(auto, 1fr);
+  gap: 1rem;
+}
+
+.all-product-page .card-con .card {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+box-shadow: rgba(14, 63, 126, 0.04) 0px 0px 0px 1px, rgba(42, 51, 69, 0.04) 0px 1px 1px -0.5px, rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px, rgba(42, 51, 70, 0.04) 0px 6px 6px -3px, rgba(14, 63, 126, 0.04) 0px 12px 12px -6px, rgba(14, 63, 126, 0.04) 0px 24px 24px -12px;}
+
+.all-product-page .card-con .card:hover {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.all-product-page .card-con .card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+/* all product page styling ended */
+
+
+
+/* view page styling started */
+.View-prod-page {
+  display: flex;
+  gap: 1rem;
+  height: 100%;
+}
+
+.View-prod-page img {
+  width: 40%;
+  height: 500px;
+  object-fit: cover;
+}
+
+.View-prod-page .content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 60%;
+}
+
+.View-prod-page .content .nonveg {
+  color: red;
+  font-size: 1.3rem;
+}
+
+.View-prod-page .content .veg {
+  color: #04e762;
+  font-size: 1.3rem;
+}
+
+.View-prod-page .content h1 {
+  font-size: 3rem;
+  font-weight: 400;
+}
+
+.View-prod-page .content h4 {
+  font-size: 1.2rem;
+  background-color: #e5e5e5;
+  width: max-content;
+  padding: 10px 5px;
+  border-radius: 8px;
+}
+
+.View-prod-page .content span {
+  font-weight: 300;
+  background-color: #04e762;
+  color: #fff;
+  padding: 0.4rem;
+  border-radius: 5px;
+}
+
+.View-prod-page .content .btn-con {
+  display: flex;
+  width: max-content;
+  gap: 1rem;
+}
+
+.View-prod-page .content .btn-con button {
+  padding: 1rem;
+}
+
+/* view page styling ended */
+
+
+/* edit page styling started */
